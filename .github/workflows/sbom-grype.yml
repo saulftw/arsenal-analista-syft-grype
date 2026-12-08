@@ -1,4 +1,6 @@
-# Pipeline: build → SBOM (artefacto) → escaneo → SARIF a Code Scanning → gate con criterio propio
+# Escanea la imagen vulnerable y la corregida y verifica que el gate actúa como se espera:
+#   vuln  → debe quedar BLOQUEADA (P1/P2)
+#   fixed → debe PASAR
 name: sbom-grype
 
 on:
@@ -9,30 +11,37 @@ on:
 
 permissions:
   contents: read
-  security-events: write   # subir SARIF a Code Scanning
-
-env:
-  IMAGE: arsenal-lab:${{ github.sha }}
+  security-events: write
 
 jobs:
   scan:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - variant: vuln
+            dockerfile: Dockerfile
+            expect: blocked
+          - variant: fixed
+            dockerfile: Dockerfile.fixed
+            expect: pass
+    env:
+      IMAGE: arsenal-lab:${{ matrix.variant }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build imagen del laboratorio
-        run: docker build -t "$IMAGE" lab/vulnerable-app
+      - name: Build (${{ matrix.variant }})
+        run: docker build -f lab/vulnerable-app/${{ matrix.dockerfile }} -t "$IMAGE" lab/vulnerable-app
 
-      # 1 · Inventario: el SBOM se guarda como artefacto del workflow (y se puede adjuntar a la release)
       - name: SBOM (Syft)
         uses: anchore/sbom-action@v0
         with:
           image: ${{ env.IMAGE }}
           format: syft-json
           output-file: sbom.syft.json
-          artifact-name: sbom-${{ github.sha }}.syft.json
+          artifact-name: sbom-${{ matrix.variant }}.syft.json
 
-      # 2 · Detección sobre el SBOM, SIN fail-build: aquí solo falla si la herramienta falla
       - name: Escaneo (Grype) → SARIF
         id: grype
         uses: anchore/scan-action@v6
@@ -40,36 +49,47 @@ jobs:
           sbom: sbom.syft.json
           fail-build: false
           output-format: sarif
-          only-fixed: true      # Code Scanning: solo lo accionable
+          only-fixed: true
 
       - name: Subir SARIF a Code Scanning
-        if: always()
+        if: always() && steps.grype.outputs.sarif != ''
         uses: github/codeql-action/upload-sarif@v3
         with:
           sarif_file: ${{ steps.grype.outputs.sarif }}
-          category: grype
+          category: grype-${{ matrix.variant }}
 
-      # 3 · JSON completo para el triage (incluye lo que no tiene fix)
       - name: Escaneo (Grype) → JSON
-        uses: anchore/scan-action@v6
         id: grypejson
+        uses: anchore/scan-action@v6
         with:
           sbom: sbom.syft.json
           fail-build: false
           output-format: json
 
-      # 4 · Gate con criterio explícito (KEV/EPSS/severidad+fix), no solo severidad CVSS
-      - name: Triage + gate
+      - name: Triage + verificación del gate
         run: |
+          set +e
           python3 scripts/triage.py "${{ steps.grypejson.outputs.json }}" --md triage.md --gate --gate-on P1,P2
-      - name: Resumen en la ejecución
+          rc=$?
+          set -e
+          if [ "${{ matrix.expect }}" = "blocked" ]; then
+            [ "$rc" -eq 1 ] || { echo "::error::La imagen vulnerable debería estar bloqueada (rc=$rc)"; exit 1; }
+            echo "::notice::Imagen vulnerable BLOQUEADA por el gate (comportamiento esperado)"
+          else
+            [ "$rc" -eq 0 ] || { echo "::error::La imagen corregida no pasa el gate (rc=$rc)"; exit 1; }
+            echo "::notice::Imagen corregida PASA el gate"
+          fi
+
+      - name: Resumen
         if: always()
-        run: test -f triage.md && cat triage.md >> "$GITHUB_STEP_SUMMARY" || true
+        run: |
+          echo "## Imagen: ${{ matrix.variant }} (esperado: ${{ matrix.expect }})" >> "$GITHUB_STEP_SUMMARY"
+          test -f triage.md && cat triage.md >> "$GITHUB_STEP_SUMMARY" || true
 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: grype-report-${{ github.sha }}
+          name: grype-report-${{ matrix.variant }}
           path: |
             triage.md
             ${{ steps.grypejson.outputs.json }}

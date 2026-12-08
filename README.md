@@ -2,7 +2,6 @@
 
 > **Gestión de vulnerabilidades basada en SBOM**: del inventario de componentes a una decisión priorizada (EPSS + KEV + VEX) y un *gate* en CI/CD.
 
-Recurso técnico escrito como documentación interna para un analista en un equipo de seguridad cloud-native. Explica **cuándo** usar la herramienta, **cómo** integrarla en una metodología y **en qué falla**.
 
 ---
 

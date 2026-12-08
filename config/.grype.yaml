@@ -1,0 +1,51 @@
+# Configuración de Grype para el equipo.
+# Se usa con:  grype <fuente> -c config/.grype.yaml
+# (o se copia como .grype.yaml en la raíz del repo, que Grype carga automáticamente)
+
+# --- Salida por defecto ----------------------------------------------------
+output: table
+# Agrupar GHSA/ALAS/etc. bajo su CVE para cruzar con otras herramientas e informes
+by-cve: false             # el gate trabaja con el ID original; activar en informes con --by-cve
+
+# --- Gate --------------------------------------------------------------------
+# Nota: en el pipeline el gate lo decide triage.py sobre el JSON (ver docs/06).
+# Esto queda como red de seguridad para ejecuciones manuales con --fail-on.
+fail-on-severity: ""      # vacío = no romper aquí; usar --fail-on explícito cuando se quiera
+
+# --- Base de datos -----------------------------------------------------------
+db:
+  auto-update: true
+  validate-age: true
+  # Una DB más vieja que esto = el escaneo no es fiable → error en lugar de falso "todo OK"
+  max-allowed-built-age: 120h
+  # cache-dir: /var/cache/grype   # útil en runners persistentes
+
+# --- Matching ----------------------------------------------------------------
+match:
+  # En Java, los matches por CPE generan muchos falsos positivos (jars sombreados, nombres genéricos).
+  # Se confía en GHSA vía coordenadas Maven. Revisar periódicamente si se pierde cobertura.
+  java:
+    using-cpes: false
+  stock:
+    using-cpes: true      # binarios sin ecosistema: sin CPE no habría ningún match
+
+# --- Supresiones -------------------------------------------------------------
+# REGLA DE EQUIPO: ninguna supresión sin `reason`. En el comentario: responsable y fecha de revisión.
+# Para "no nos afecta" preferir OpenVEX (vex/openvex.json): es un estándar y viaja con el artefacto.
+ignore:
+  # Debian marca estas como "won't fix" (sin parche previsto). Se gestionan como riesgo aceptado
+  # en el registro de riesgos, no como tickets. Se siguen viendo con --show-suppressed.
+  # ⚠️ Auditar periódicamente ordenando por EPSS (run-lab.sh, paso 5b): en el laboratorio esta regla
+  #    ocultaba CVE-2023-50387 (KeyTrap, EPSS ~100 %). Si aparece algo así → cambiar de imagen base.
+  # Responsable: equipo de seguridad · Revisión: trimestral
+  - fix-state: wont-fix
+    reason: "Riesgo aceptado por política: la distro no publicará parche (registro de riesgos RSK-012)"
+
+  # Ejemplo de supresión puntual y acotada (paquete + versión + ubicación):
+  # CVE en una herramienta de build que solo existe en la imagen de CI, nunca en runtime.
+  # Responsable: Saúl · Revisar: 2027-03-01 (o al cambiar la imagen de CI)
+  - vulnerability: CVE-2018-20225
+    package:
+      name: pip
+      type: python
+    reason: "pip solo se usa en build; la imagen final no ejecuta pip con índices externos"

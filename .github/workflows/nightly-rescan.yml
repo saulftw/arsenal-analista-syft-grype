@@ -1,0 +1,36 @@
+# Re-escaneo nocturno de SBOMs ya generados con la DB del día.
+# Detecta CVEs publicados DESPUÉS del despliegue sin reconstruir imágenes.
+name: nightly-rescan
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 03:17 UTC (minuto no redondo para no coincidir con la cola de las :00)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rescan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Instalar Grype
+        uses: anchore/scan-action/download-grype@v6
+        id: grype
+
+      - name: Re-escaneo de sboms/
+        env:
+          GRYPE_CHECK_FOR_APP_UPDATE: "false"
+        run: |
+          export PATH="$(dirname "${{ steps.grype.outputs.cmd }}"):$PATH"
+          ./scripts/rescan-sboms.sh sboms rescan-out | tee rescan.log
+          if grep -q "⚠️" rescan.log; then
+            echo "::warning::Hay SBOMs con hallazgos P1 nuevos (ver artefacto rescan-out)"
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rescan-${{ github.run_id }}
+          path: rescan-out/

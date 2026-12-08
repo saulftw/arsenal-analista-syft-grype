@@ -1,0 +1,33 @@
+Hallazgos únicos (CVE+paquete+versión): 294
+Por prioridad: P1=16 (72 h) · P2=66 (15 días) · P3=115 (30 días) · P4=97 (backlog)
+Por severidad: Critical=13 · High=75 · Medium=111 · Low=24 · Negligible=71
+En CISA KEV: 2 · Con fix: 216 · Baja confianza (solo CPE): 81
+Actualizar primero: python@3.8.17 (26), django@3.2 (23), urllib3@1.23 (6), log4j-core@2.14.1 (4), setuptools@57.5.0 (3)
+
+PRIO VULN                 SEV         EPSS KEV PAQUETE                                FIX               
+P1   GHSA-jfh8-c2jp-5v3q  Critical  100.0% ✔   log4j-core@2.14.1                      2.15.0            
+P1   GHSA-7rjr-3q55-vv33  Critical  100.0% ✔   log4j-core@2.14.1                      2.16.0            
+P1   GHSA-p6xc-xr62-6r2g  High      100.0%     log4j-core@2.14.1                      2.17.0            
+P1   GHSA-8489-44mv-ggj8  Medium     97.9%     log4j-core@2.14.1                      2.17.1            
+P1   CVE-2024-2961        High       88.3%     libc-bin@2.28-10+deb10u2               2.28-10+deb10u3   
+P1   CVE-2024-2961        High       88.3%     libc6@2.28-10+deb10u2                  2.28-10+deb10u3   
+P1   GHSA-p64x-8rxx-wf6q  Critical   73.6%     django@3.2                             3.2.14            
+P1   GHSA-2hrw-hx67-34x6  High       62.6%     django@3.2                             3.2.18            
+P1   GHSA-6cw3-g6wv-c2xv  High       53.8%     django@3.2                             3.2.12            
+P1   GHSA-qmf9-6jqf-j8fq  High       53.4%     django@3.2                             3.2.23            
+P1   GHSA-q2jf-h9jm-m7p4  High       47.4%     django@3.2                             3.2.17            
+P1   GHSA-xpfp-f569-q3p2  Critical   44.4%     django@3.2                             3.2.5             
+P1   CVE-2025-57833       High       23.7%     django@3.2                             4.2.24,5.1.12,5.2.
+P1   GHSA-6w2r-r2m5-xq5w  High       23.7%     django@3.2                             4.2.24            
+P1   GHSA-frmv-pr5f-9mcr  Critical   19.5%     django@3.2                             4.2.26            
+P1   GHSA-2gwj-7jmv-h26r  Critical   18.7%     django@3.2                             3.2.13            
+P2   GHSA-x84v-xcm2-53pg  High        6.9%     requests@2.19.0                        2.20.0            
+P2   GHSA-8q59-q68h-6hv4  Critical    6.2%     pyyaml@5.3                             5.4               
+P2   GHSA-p99v-5w3c-jqq9  High        5.3%     django@3.2                             3.2.4             
+P2   GHSA-rxjp-mfm9-w4wr  High        4.7%     django@3.2                             3.2.1             
+P2   GHSA-6757-jp84-gxfx  Critical    4.7%     pyyaml@5.3                             5.3.1             
+P2   GHSA-qrw5-5h28-6cmg  High        3.8%     django@3.2                             3.2.16            
+P2   GHSA-462w-v97r-4m45  High        3.6%     jinja2@2.10                            2.10.1            
+P2   CVE-2021-39537       High        3.2%     libncursesw6@6.1+20181013-2+deb10u3    6.1+20181013-2+deb
+P2   CVE-2021-39537       High        3.2%     libtinfo6@6.1+20181013-2+deb10u3       6.1+20181013-2+deb
+... 269 más (usa --md o --json para el listado completo)

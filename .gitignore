@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+rescan-out/
+.grype-db/

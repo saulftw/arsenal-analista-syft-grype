@@ -1,0 +1,86 @@
+{
+  "_comment": "Fixture SINTÉTICO para tests de triage.py: misma estructura que `grype -o json`, datos reducidos a mano.",
+  "matches": [
+    {
+      "vulnerability": {
+        "id": "CVE-2021-44228", "severity": "Critical",
+        "fix": {"versions": ["2.15.0"], "state": "fixed"},
+        "epss": [{"cve": "CVE-2021-44228", "epss": 0.944, "percentile": 0.999}],
+        "knownExploited": [{"cve": "CVE-2021-44228", "vendorProject": "Apache", "product": "Log4j2"}],
+        "risk": 95.1
+      },
+      "relatedVulnerabilities": [],
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "log4j-core", "version": "2.14.1", "type": "java-archive",
+                   "locations": [{"path": "/app/lib/log4j-core-2.14.1.jar"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "GHSA-8q59-q68h-6hv4", "severity": "Critical",
+        "fix": {"versions": ["5.4"], "state": "fixed"}, "epss": [], "risk": 2.0
+      },
+      "relatedVulnerabilities": [
+        {"id": "CVE-2020-14343", "epss": [{"cve": "CVE-2020-14343", "epss": 0.02, "percentile": 0.85}]}
+      ],
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "PyYAML", "version": "5.3", "type": "python",
+                   "locations": [{"path": "/usr/local/lib/python3.8/site-packages/PyYAML-5.3.dist-info/METADATA"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0001", "severity": "High",
+        "fix": {"versions": [], "state": "wont-fix"}, "epss": [{"epss": 0.001, "percentile": 0.2}], "risk": 0.5
+      },
+      "matchDetails": [{"type": "exact-indirect-match"}],
+      "artifact": {"name": "libfoo", "version": "1.0-1", "type": "deb", "locations": [{"path": "/var/lib/dpkg/status"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0002", "severity": "Medium",
+        "fix": {"versions": ["2.0"], "state": "fixed"}, "epss": [{"epss": 0.15, "percentile": 0.95}], "risk": 4.0
+      },
+      "matchDetails": [{"type": "cpe-match"}],
+      "artifact": {"name": "bar", "version": "1.0", "type": "binary", "locations": [{"path": "/opt/bar"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0003", "severity": "Medium",
+        "fix": {"versions": ["1.2"], "state": "fixed"}, "epss": [], "risk": 0.3
+      },
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "baz", "version": "1.1", "type": "npm", "locations": [{"path": "/a"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0003", "severity": "Medium",
+        "fix": {"versions": ["1.2"], "state": "fixed"}, "epss": [], "risk": 0.3
+      },
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "baz", "version": "1.1", "type": "npm", "locations": [{"path": "/b"}]}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2011-3389", "severity": "Negligible",
+        "fix": {"versions": [], "state": "not-fixed"}, "epss": [{"epss": 0.73, "percentile": 0.99}], "risk": 3.7
+      },
+      "matchDetails": [{"type": "exact-indirect-match"}],
+      "artifact": {"name": "libgnutls30", "version": "3.6.7", "type": "deb", "locations": []}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0005", "severity": "High",
+        "fix": {"versions": [], "state": "not-fixed"}, "epss": [{"epss": 0.5, "percentile": 0.99}], "risk": 30
+      },
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "nofix", "version": "1.0", "type": "deb", "locations": []}
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2099-0004", "severity": "Low",
+        "fix": {"versions": [], "state": "not-fixed"}, "risk": 0.1
+      },
+      "matchDetails": [{"type": "exact-direct-match"}],
+      "artifact": {"name": "qux", "version": "0.1", "type": "deb", "locations": []}
+    }
+  ]
+}

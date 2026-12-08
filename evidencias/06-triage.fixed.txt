@@ -1,0 +1,32 @@
+Hallazgos únicos (CVE+paquete+versión): 246
+Por prioridad: P1=0 (72 h) · P2=0 (15 días) · P3=61 (30 días) · P4=185 (backlog)
+Por severidad: High=51 · Medium=67 · Low=11 · Negligible=91 · Unknown=26
+En CISA KEV: 0 · Con fix: 14 · Baja confianza (solo CPE): 14
+
+PRIO VULN                 SEV         EPSS KEV PAQUETE                                FIX               
+P3   CVE-2026-112314      High        1.5%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-112314      High        1.5%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-112314      High        1.5%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-112314      High        1.5%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-119079      High        1.4%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-119079      High        1.4%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-119079      High        1.4%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-119079      High        1.4%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-112320      High        1.4%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-112321      High        1.4%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-112320      High        1.4%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-112321      High        1.4%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-112320      High        1.4%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-112321      High        1.4%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-112320      High        1.4%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-112321      High        1.4%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-112322      High        1.2%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-112323      High        1.2%     libgssapi-krb5-2@1.20.1-2+deb12u5      not-fixed         
+P3   CVE-2026-112322      High        1.2%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-112323      High        1.2%     libk5crypto3@1.20.1-2+deb12u5          not-fixed         
+P3   CVE-2026-112322      High        1.2%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-112323      High        1.2%     libkrb5-3@1.20.1-2+deb12u5             not-fixed         
+P3   CVE-2026-112322      High        1.2%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-112323      High        1.2%     libkrb5support0@1.20.1-2+deb12u5       not-fixed         
+P3   CVE-2026-107784*     Medium      1.2%     python@3.12.16                         3.16.0            
+... 221 más (usa --md o --json para el listado completo)

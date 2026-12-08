@@ -1,0 +1,3 @@
+Hallazgos de PyYAML suprimidos por VEX: 1
+NAME                INSTALLED               FIXED IN                                  TYPE          VULNERABILITY        SEVERITY    EPSS            RISK                        
+pyyaml              5.3                     5.4                                       python        GHSA-8q59-q68h-6hv4  Critical    6.2% (93rd)     5.8    (suppressed by VEX)

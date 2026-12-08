@@ -1,0 +1,10 @@
+ 100.0%  CVE-2023-50387   High       libudev1@241-7~deb10u9
+ 100.0%  CVE-2023-50387   High       libsystemd0@241-7~deb10u9
+  74.3%  CVE-2023-50868   High       libudev1@241-7~deb10u9
+  74.3%  CVE-2023-50868   High       libsystemd0@241-7~deb10u9
+  59.3%  CVE-2024-2511    Medium     openssl@1.1.1n-0+deb10u5
+  59.3%  CVE-2024-2511    Medium     libssl1.1@1.1.1n-0+deb10u5
+  48.5%  CVE-2019-8457    Negligible libdb5.3@5.3.28+dfsg1-0.5
+  11.0%  CVE-2019-19603   Negligible libsqlite3-0@3.27.2-3+deb10u2
+  10.7%  CVE-2019-19924   Negligible libsqlite3-0@3.27.2-3+deb10u2
+   9.4%  CVE-2019-17543   Low        liblz4-1@1.8.3-1+deb10u1

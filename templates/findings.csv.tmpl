@@ -1,0 +1,4 @@
+"vulnerabilidad","severidad","paquete","version","tipo","fix_versions","fix_state","ubicacion","url"
+{{- range .Matches }}
+"{{ .Vulnerability.ID }}","{{ .Vulnerability.Severity }}","{{ .Artifact.Name }}","{{ .Artifact.Version }}","{{ .Artifact.Type }}","{{ join " " .Vulnerability.Fix.Versions }}","{{ .Vulnerability.Fix.State }}","{{ range $i, $l := .Artifact.Locations }}{{ if $i }} {{ end }}{{ $l.RealPath }}{{ end }}","{{ .Vulnerability.DataSource }}"
+{{- end }}

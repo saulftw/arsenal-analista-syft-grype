@@ -1,0 +1,6 @@
+# Versiones antiguas a propósito (laboratorio)
+Django==3.2.0
+PyYAML==5.3
+requests==2.19.0
+urllib3==1.23   # requests 2.19 exige urllib3<1.24
+Jinja2==2.10

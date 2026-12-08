@@ -1,0 +1,3 @@
+     81 cpe-match
+    109 exact-direct-match
+    104 exact-indirect-match

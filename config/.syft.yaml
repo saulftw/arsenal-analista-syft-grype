@@ -1,0 +1,26 @@
+# Configuración de Syft para el equipo.
+# Se usa con:  syft <fuente> -c config/.syft.yaml
+
+# Formatos que se generan en cada release (se catalogan una vez, se escriben varios)
+output:
+  - "syft-json"          # el más completo; es el que se le da a Grype
+  - "cyclonedx-json"     # para Dependency-Track / clientes / auditoría
+
+# squashed = lo que de verdad hay en el filesystem final (gate de CI)
+# all-layers = incluye ficheros borrados en capas posteriores (hunting / forense)
+scope: squashed
+
+# Ruido que no llega a producción
+exclude:
+  - "./**/test/**"
+  - "./**/tests/**"
+  - "./**/node_modules/.cache/**"
+
+# Cuando los artefactos traen su propio SBOM dentro, incorporarlo
+select-catalogers:
+  - "+sbom-cataloger"
+
+# Que el SBOM identifique bien el artefacto (Dependency-Track agrupa por nombre/versión)
+# source:
+#   name: "mi-servicio"
+#   version: "1.4.2"

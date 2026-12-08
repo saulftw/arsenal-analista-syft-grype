@@ -1,0 +1,32 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://github.com/REPLACE_ME/arsenal-analista-syft-grype/vex/2026-001",
+  "author": "Equipo de Seguridad <security@example.com>",
+  "role": "Document Creator",
+  "timestamp": "2026-12-08T10:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "GHSA-8q59-q68h-6hv4",
+        "aliases": [
+          "CVE-2020-14343"
+        ],
+        "description": "PyYAML < 5.4: ejecución de código arbitrario vía full_load()/FullLoader"
+      },
+      "products": [
+        {
+          "@id": "arsenal-lab:vuln",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/pyyaml@5.3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "La aplicación solo invoca yaml.safe_load() (app.py:load_config). full_load/FullLoader no se usa en ningún punto; verificado con: grep -rn 'full_load\\|FullLoader\\|yaml.load(' lab/vulnerable-app/ → sin resultados. Revisar si cambia el código de carga de configuración."
+    }
+  ]
+}

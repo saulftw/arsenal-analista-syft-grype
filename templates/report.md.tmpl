@@ -1,0 +1,29 @@
+# Informe de vulnerabilidades
+
+| Campo | Valor |
+|---|---|
+| Tipo de fuente | {{ .Source.Type }} |
+| Distro | {{ .Distro.Name }} {{ .Distro.Version }} |
+| Grype | {{ .Descriptor.Version }} |
+| Fecha | {{ .Descriptor.Timestamp }} |
+| Hallazgos | {{ len .Matches }} |
+| Suprimidos | {{ len .IgnoredMatches }} (ver con `--show-suppressed`) |
+
+## Hallazgos
+
+| Vulnerabilidad | Severidad | Paquete | Versión | Tipo | Fix | Estado |
+|---|---|---|---|---|---|---|
+{{- range .Matches }}
+| [{{ .Vulnerability.ID }}]({{ .Vulnerability.DataSource }}) | {{ .Vulnerability.Severity }} | `{{ .Artifact.Name }}` | {{ .Artifact.Version }} | {{ .Artifact.Type }} | {{ join ", " .Vulnerability.Fix.Versions }} | {{ .Vulnerability.Fix.State }} |
+{{- end }}
+
+{{- if .IgnoredMatches }}
+
+## Suprimidos
+
+| Vulnerabilidad | Paquete |
+|---|---|
+{{- range .IgnoredMatches }}
+| {{ .Vulnerability.ID }} | `{{ .Artifact.Name }}@{{ .Artifact.Version }}` |
+{{- end }}
+{{- end }}

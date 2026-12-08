@@ -1,0 +1,23 @@
+# Versión remediada del laboratorio (fase 5 de la metodología).
+# Cambios:
+#   1. Imagen base soportada (Debian 12 "bookworm", Python 3.12)
+#   2. Dependencias Python actualizadas (requirements.fixed.txt)
+#   3. log4j-core/api actualizados a la rama 2.25.x
+#   4. Paquetes del SO actualizados (apt-get upgrade) y pip/setuptools/wheel al día
+# Revisa las últimas versiones antes de usarlo: las fijadas aquí son las vigentes al escribir el recurso.
+FROM python:3.12-slim-bookworm
+
+# La imagen base oficial se publica con cierto retraso respecto a los parches de Debian
+RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir --upgrade pip setuptools wheel
+
+WORKDIR /app
+COPY requirements.fixed.txt requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+ADD https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/2.25.5/log4j-core-2.25.5.jar /app/lib/
+ADD https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-api/2.25.5/log4j-api-2.25.5.jar /app/lib/
+
+COPY app.py .
+USER nobody
+CMD ["python", "app.py"]

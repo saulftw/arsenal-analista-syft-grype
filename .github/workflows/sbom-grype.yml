@@ -1,0 +1,75 @@
+# Pipeline: build → SBOM (artefacto) → escaneo → SARIF a Code Scanning → gate con criterio propio
+name: sbom-grype
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write   # subir SARIF a Code Scanning
+
+env:
+  IMAGE: arsenal-lab:${{ github.sha }}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build imagen del laboratorio
+        run: docker build -t "$IMAGE" lab/vulnerable-app
+
+      # 1 · Inventario: el SBOM se guarda como artefacto del workflow (y se puede adjuntar a la release)
+      - name: SBOM (Syft)
+        uses: anchore/sbom-action@v0
+        with:
+          image: ${{ env.IMAGE }}
+          format: syft-json
+          output-file: sbom.syft.json
+          artifact-name: sbom-${{ github.sha }}.syft.json
+
+      # 2 · Detección sobre el SBOM, SIN fail-build: aquí solo falla si la herramienta falla
+      - name: Escaneo (Grype) → SARIF
+        id: grype
+        uses: anchore/scan-action@v6
+        with:
+          sbom: sbom.syft.json
+          fail-build: false
+          output-format: sarif
+          only-fixed: true      # Code Scanning: solo lo accionable
+
+      - name: Subir SARIF a Code Scanning
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: ${{ steps.grype.outputs.sarif }}
+          category: grype
+
+      # 3 · JSON completo para el triage (incluye lo que no tiene fix)
+      - name: Escaneo (Grype) → JSON
+        uses: anchore/scan-action@v6
+        id: grypejson
+        with:
+          sbom: sbom.syft.json
+          fail-build: false
+          output-format: json
+
+      # 4 · Gate con criterio explícito (KEV/EPSS/severidad+fix), no solo severidad CVSS
+      - name: Triage + gate
+        run: |
+          python3 scripts/triage.py "${{ steps.grypejson.outputs.json }}" --md triage.md --gate --gate-on P1,P2
+      - name: Resumen en la ejecución
+        if: always()
+        run: test -f triage.md && cat triage.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grype-report-${{ github.sha }}
+          path: |
+            triage.md
+            ${{ steps.grypejson.outputs.json }}

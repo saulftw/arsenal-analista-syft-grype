@@ -1,0 +1,295 @@
+NAME           INSTALLED               FIXED IN                                  TYPE          VULNERABILITY        SEVERITY    EPSS            RISK          
+log4j-core     2.14.1                  2.15.0                                    java-archive  GHSA-jfh8-c2jp-5v3q  Critical    100.0% (100th)  100.0  (kev)  
+log4j-core     2.14.1                  2.16.0                                    java-archive  GHSA-7rjr-3q55-vv33  Critical    100.0% (99th)   99.0   (kev)  
+log4j-core     2.14.1                  2.17.0                                    java-archive  GHSA-p6xc-xr62-6r2g  High        100.0% (99th)   80.5          
+django         3.2                     3.2.14                                    python        GHSA-p64x-8rxx-wf6q  Critical    73.6% (99th)    68.3          
+libc-bin       2.28-10+deb10u2         2.28-10+deb10u3                           deb           CVE-2024-2961        High        88.3% (99th)    65.4          
+libc6          2.28-10+deb10u2         2.28-10+deb10u3                           deb           CVE-2024-2961        High        88.3% (99th)    65.4          
+log4j-core     2.14.1                  2.17.1                                    java-archive  GHSA-8489-44mv-ggj8  Medium      97.9% (99th)    56.8          
+django         3.2                     3.2.18                                    python        GHSA-2hrw-hx67-34x6  High        62.6% (99th)    48.8          
+django         3.2                     3.2.12                                    python        GHSA-6cw3-g6wv-c2xv  High        53.8% (99th)    42.0          
+django         3.2                     3.2.23                                    python        GHSA-qmf9-6jqf-j8fq  High        53.4% (99th)    41.7          
+django         3.2                     3.2.5                                     python        GHSA-xpfp-f569-q3p2  Critical    44.4% (98th)    41.2          
+django         3.2                     3.2.17                                    python        GHSA-q2jf-h9jm-m7p4  High        47.4% (98th)    37.0          
+django         3.2                     *4.2.24, 5.1.12, 5.2.6                    python        CVE-2025-57833       High        23.7% (97th)    17.9          
+django         3.2                     4.2.26                                    python        GHSA-frmv-pr5f-9mcr  Critical    19.5% (97th)    17.6          
+django         3.2                     3.2.13                                    python        GHSA-2gwj-7jmv-h26r  Critical    18.7% (97th)    17.3          
+django         3.2                     4.2.24                                    python        GHSA-6w2r-r2m5-xq5w  High        23.7% (97th)    17.3          
+pyyaml         5.3                     5.4                                       python        GHSA-8q59-q68h-6hv4  Critical    6.2% (93rd)     5.8           
+requests       2.19.0                  2.20.0                                    python        GHSA-x84v-xcm2-53pg  High        6.9% (94th)     5.2           
+pyyaml         5.3                     5.3.1                                     python        GHSA-6757-jp84-gxfx  Critical    4.7% (92nd)     4.3           
+django         3.2                     3.2.4                                     python        GHSA-p99v-5w3c-jqq9  High        5.3% (92nd)     4.1           
+django         3.2                     3.2.1                                     python        GHSA-rxjp-mfm9-w4wr  High        4.7% (92nd)     3.7           
+libgnutls30    3.6.7-4+deb10u10                                                  deb           CVE-2011-3389        Negligible  73.3% (99th)    3.7           
+libssl1.1      1.1.1n-0+deb10u5        1.1.1n-0+deb10u6                          deb           CVE-2023-3446        Medium      6.5% (93rd)     3.4           
+openssl        1.1.1n-0+deb10u5        1.1.1n-0+deb10u6                          deb           CVE-2023-3446        Medium      6.5% (93rd)     3.4           
+django         3.2                     3.2.16                                    python        GHSA-qrw5-5h28-6cmg  High        3.8% (90th)     2.9           
+jinja2         2.10                    2.10.1                                    python        GHSA-462w-v97r-4m45  High        3.6% (89th)     2.8           
+django         3.2                     3.2.13                                    python        GHSA-w24h-v9qh-8gxj  Critical    2.9% (87th)     2.7           
+libncursesw6   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2021-39537       High        3.2% (88th)     2.6           
+libtinfo6      6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2021-39537       High        3.2% (88th)     2.6           
+ncurses-base   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2021-39537       High        3.2% (88th)     2.6           
+ncurses-bin    6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2021-39537       High        3.2% (88th)     2.6           
+django         3.2                     3.2.20                                    python        GHSA-jh3w-4vvf-mjgr  High        3.0% (87th)     2.3           
+urllib3        1.23                    2.6.3                                     python        GHSA-38jv-5279-wg99  High        2.9% (87th)     2.3           
+urllib3        1.23                    1.24.2                                    python        GHSA-mh33-7rrq-662w  High        2.9% (87th)     2.3           
+setuptools     57.5.0                  65.5.1                                    python        GHSA-r9hx-vwmv-q579  High        2.6% (86th)     2.1           
+jinja2         2.10                    2.11.3                                    python        GHSA-g3rq-g295-4j3m  Medium      3.6% (89th)     2.0           
+django         3.2                     3.2.12                                    python        GHSA-95rw-fx8r-36v6  Medium      3.5% (89th)     1.9           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2024-7592        High        2.3% (83rd)     1.7           
+django         3.2                     3.2.11                                    python        GHSA-53qw-q765-4fww  High        2.2% (83rd)     1.7           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2024-6232        High        2.2% (83rd)     1.7           
+requests       2.19.0                  2.31.0                                    python        GHSA-j8r2-6x86-q33q  Medium      3.0% (87th)     1.7           
+libexpat1      2.2.6-2+deb10u6         2.2.6-2+deb10u7                           deb           CVE-2023-52425       High        2.1% (82nd)     1.6           
+libssl1.1      1.1.1n-0+deb10u5        1.1.1n-0+deb10u6                          deb           CVE-2023-3817        Medium      3.0% (88th)     1.6           
+openssl        1.1.1n-0+deb10u5        1.1.1n-0+deb10u6                          deb           CVE-2023-3817        Medium      3.0% (88th)     1.6           
+setuptools     57.5.0                  70.0.0                                    python        GHSA-cx63-2mw6-8hw5  High        2.0% (81st)     1.5           
+django         3.2                     3.2.11                                    python        GHSA-8c5j-9r9f-c6w8  High        2.0% (81st)     1.5           
+django         3.2                     3.2.2                                     python        GHSA-qm57-vhq3-3fwf  Medium      2.7% (86th)     1.5           
+django         3.2                     3.2.11                                    python        GHSA-jrh2-hc4r-7jwx  Medium      2.6% (85th)     1.4           
+django         3.2                     4.2.26                                    python        GHSA-qw25-v68c-qjf3  High        1.9% (80th)     1.4           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2025-4517        Critical    1.5% (75th)     1.4           
+django         3.2                     3.2.4                                     python        GHSA-68w8-qjq3-2gfm  Medium      2.5% (85th)     1.4           
+urllib3        1.23                    1.25.9                                    python        GHSA-wqvq-5m8c-6g24  Medium      2.3% (83rd)     1.3           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2023-27043       Medium      2.5% (85th)     1.3           
+django         3.2                     3.2.19                                    python        GHSA-r3xc-prgr-mg9p  Critical    1.4% (73rd)     1.3           
+django         3.2                     3.2.10                                    python        GHSA-v6rh-hp5x-86rv  Medium      2.1% (82nd)     1.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.11, ...  binary        CVE-2025-13836       High        1.7% (78th)     1.3           
+libncursesw6   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u4                    deb           CVE-2020-19189       Medium      2.2% (83rd)     1.3           
+libtinfo6      6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u4                    deb           CVE-2020-19189       Medium      2.2% (83rd)     1.3           
+ncurses-base   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u4                    deb           CVE-2020-19189       Medium      2.2% (83rd)     1.3           
+ncurses-bin    6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u4                    deb           CVE-2020-19189       Medium      2.2% (83rd)     1.3           
+libgnutls30    3.6.7-4+deb10u10        3.6.7-4+deb10u12                          deb           CVE-2024-0553        High        1.7% (77th)     1.2           
+setuptools     57.5.0                  78.1.1                                    python        GHSA-5rjg-fvgr-3xxf  High        1.6% (76th)     1.2           
+django         3.2                     5.2.17                                    python        GHSA-q238-5cxm-5c9h  Medium      2.2% (83rd)     1.2           
+python         3.8.17                                                            binary        CVE-2023-36632       High        1.6% (76th)     1.2           
+libsqlite3-0   3.27.2-3+deb10u2                                                  deb           CVE-2022-35737       Negligible  23.6% (97th)    1.2           
+django         3.2                     3.2.24                                    python        GHSA-xxj9-f6rv-m3x4  High        1.6% (76th)     1.2           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2025-4138        High        1.5% (75th)     1.1           
+urllib3        1.23                    1.24.3                                    python        GHSA-r64q-w8jr-g9qp  Medium      2.1% (81st)     1.1           
+django         3.2                     3.2.22                                    python        GHSA-h8gc-pgj2-vjm3  High        1.5% (74th)     1.1           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2024-8088        High        1.3% (70th)     1.0           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2024-33599       High        1.3% (71st)     1.0           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2024-33599       High        1.3% (71st)     1.0           
+libexpat1      2.2.6-2+deb10u6                                                   deb           CVE-2013-0340        Negligible  19.4% (97th)    1.0           
+urllib3        1.23                    1.26.17                                   python        GHSA-v845-jxx5-vc9f  High        1.4% (72nd)     1.0           
+django         3.2                     *3.2.25, 4.2.11, 5.0.3                    python        CVE-2024-27351       Medium      1.9% (79th)     1.0           
+django         3.2                     3.2.25                                    python        GHSA-vm8q-m57g-pff3  Medium      1.9% (79th)     1.0           
+django         3.2                     5.2.17                                    python        GHSA-wvqv-fj8w-qmhm  High        1.1% (67th)     0.9           
+python         3.8.17                  *3.9.22, 3.10.17, 3.11.12, 3.12.9, ...    binary        CVE-2025-0938        Medium      1.5% (75th)     0.9           
+django         3.2                     3.2.21                                    python        GHSA-7h4p-27mh-hmrw  Medium      1.5% (75th)     0.8           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2024-4032        High        1.1% (66th)     0.8           
+python         3.8.17                  *3.11.18, 3.12.16, 3.13.18, 3.14.10, ...  binary        CVE-2026-115557      Critical    0.9% (60th)     0.8           
+idna           2.7                     3.7                                       python        GHSA-jjg7-2v4v-x38h  Medium      1.4% (73rd)     0.8           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2024-33601       High        1.1% (66th)     0.8           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2024-33601       High        1.1% (66th)     0.8           
+libgnutls30    3.6.7-4+deb10u10        3.6.7-4+deb10u11                          deb           CVE-2023-5981        Medium      1.4% (73rd)     0.8           
+django         3.2                     3.2.15                                    python        GHSA-8x94-hmjh-97hq  High        0.9% (62nd)     0.8           
+libncursesw6   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2023-29491       High        1.0% (63rd)     0.7           
+libtinfo6      6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2023-29491       High        1.0% (63rd)     0.7           
+ncurses-base   6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2023-29491       High        1.0% (63rd)     0.7           
+ncurses-bin    6.1+20181013-2+deb10u3  6.1+20181013-2+deb10u5                    deb           CVE-2023-29491       High        1.0% (63rd)     0.7           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2025-4330        High        1.0% (63rd)     0.7           
+bsdutils       1:2.33.1-0.1            2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+fdisk          2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+libblkid1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+libfdisk1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+libmount1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+libsmartcols1  2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+libuuid1       2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+mount          2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+util-linux     2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2024-28085       Low         2.2% (83rd)     0.7           
+log4j-core     2.14.1                  2.25.4                                    java-archive  GHSA-3pxv-7cmr-fjr4  Medium      1.2% (68th)     0.7           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-6100        High        0.9% (59th)     0.7           
+python         3.8.17                  3.16.0                                    binary        CVE-2026-107784      Medium      1.2% (69th)     0.7           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2024-33600       Medium      1.2% (69th)     0.7           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2024-33600       Medium      1.2% (69th)     0.7           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-19445       Critical    0.7% (53rd)     0.6           
+python         3.8.17                  *3.9.21, 3.10.16, 3.11.11, 3.12.8, ...    binary        CVE-2024-50602       Medium      1.1% (67th)     0.6           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-15308       High        0.8% (57th)     0.6           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.14, 3.11.9, ...     binary        CVE-2024-0397        High        0.8% (58th)     0.6           
+urllib3        1.23                    2.6.0                                     python        GHSA-2xpw-w6gg-jr37  High        0.7% (55th)     0.6           
+python         3.8.17                  *3.8.20, 3.9.20, 3.10.15, 3.11.10, ...    binary        CVE-2024-6923        Medium      1.1% (66th)     0.6           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-11940       High        0.8% (56th)     0.6           
+python         3.8.17                  *3.9.24, 3.10.19, 3.11.14, 3.12.12, ...   binary        CVE-2025-8194        High        0.8% (56th)     0.6           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.13, ...  binary        CVE-2026-4224        High        0.8% (56th)     0.5           
+urllib3        1.23                    1.26.19                                   python        GHSA-34jh-p97f-mpxf  Medium      1.1% (67th)     0.5           
+requests       2.19.0                  2.32.4                                    python        GHSA-9hjg-9r4m-mvj7  Medium      1.0% (64th)     0.5           
+jinja2         2.10                    3.1.4                                     python        GHSA-h75v-3vvj-5mfj  Medium      1.0% (63rd)     0.5           
+python         3.8.17                  *3.10.22, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-7210        High        0.7% (53rd)     0.5           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2025-4435        High        0.6% (51st)     0.5           
+python         3.8.17                  *3.13.10, 3.14.1, 3.15.0a2                binary        CVE-2025-12781       Medium      0.9% (59th)     0.5           
+jinja2         2.10                    3.1.3                                     python        GHSA-h5c8-rqwp-cp95  Medium      0.9% (60th)     0.5           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.11, ...  binary        CVE-2025-12084       Medium      0.9% (59th)     0.5           
+python         3.8.17                  *3.9.21, 3.10.16, 3.11.11, 3.12.8, ...    binary        CVE-2024-9287        High        0.7% (52nd)     0.5           
+log4j-core     2.14.1                  2.25.3                                    java-archive  GHSA-vc5p-v9hr-52mj  Medium      0.8% (57th)     0.4           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2024-12718       Medium      0.8% (59th)     0.4           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-19553       High        0.6% (48th)     0.4           
+python         3.8.17                  *3.9.24, 3.10.0b1                         binary        CVE-2024-5642        Medium      0.7% (56th)     0.4           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-17084       Medium      0.8% (56th)     0.4           
+python         3.8.17                  *3.8.18, 3.9.18, 3.10.13, 3.11.5          binary        CVE-2023-40217       Medium      0.8% (57th)     0.4           
+django         3.2                     4.2.16                                    python        GHSA-rrqc-c2jx-6jgv  Medium      0.8% (57th)     0.4           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.13, ...  binary        CVE-2026-3644        High        0.5% (47th)     0.4           
+libsqlite3-0   3.27.2-3+deb10u2                                                  deb           CVE-2020-11656       Negligible  7.7% (94th)     0.4           
+django         3.2                     4.2.22                                    python        GHSA-7xr5-9hcq-chf9  Medium      0.8% (58th)     0.4           
+urllib3        1.23                    2.8.0                                     python        GHSA-vxq7-64xx-v4gw  High        0.4% (40th)     0.4           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-7774        Medium      0.6% (50th)     0.4           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-11972       High        0.4% (40th)     0.3           
+log4j-core     2.14.1                  2.25.4                                    java-archive  GHSA-h383-gmxw-35v2  Medium      0.6% (49th)     0.3           
+bsdutils       1:2.33.1-0.1            2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+fdisk          2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+libblkid1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+libfdisk1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+libmount1      2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+libsmartcols1  2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+libuuid1       2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+mount          2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+util-linux     2.33.1-0.1              2.33.1-0.1+deb10u1                        deb           CVE-2021-37600       Medium      0.7% (53rd)     0.3           
+log4j-core     2.14.1                  2.25.4                                    java-archive  GHSA-6hg6-v5c8-fphq  Medium      0.6% (50th)     0.3           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-1502        Medium      0.6% (51st)     0.3           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-9669        High        0.4% (38th)     0.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.12, ...  binary        CVE-2025-11468       Medium      0.6% (51st)     0.3           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-87910       Medium      0.6% (50th)     0.3           
+log4j-api      2.14.1                  2.25.5                                    java-archive  GHSA-qv9r-c865-cp47  Medium      0.6% (48th)     0.3           
+urllib3        1.23                    1.24.2                                    python        GHSA-gwvm-45gx-3cf8  Medium      0.6% (49th)     0.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.12, ...  binary        CVE-2026-1299        Medium      0.6% (48th)     0.3           
+jinja2         2.10                    3.1.5                                     python        GHSA-q2x7-8rv6-6q7h  Medium      0.5% (45th)     0.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.12, ...  binary        CVE-2026-0865        Medium      0.6% (47th)     0.3           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2024-33602       High        0.4% (36th)     0.3           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2024-33602       High        0.4% (36th)     0.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.12, ...  binary        CVE-2025-15282       Medium      0.5% (46th)     0.3           
+urllib3        1.23                    1.26.18                                   python        GHSA-g4mx-q9vg-27p4  Medium      0.6% (49th)     0.3           
+setuptools     57.5.0                  83.0.0                                    python        GHSA-h35f-9h28-mq5c  Medium      0.5% (46th)     0.3           
+python         3.8.17                  *3.9.24, 3.10.19, 3.11.14, 3.12.12, ...   binary        CVE-2025-6069        Medium      0.6% (51st)     0.3           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2018-20796       Negligible  5.8% (93rd)     0.3           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2018-20796       Negligible  5.8% (93rd)     0.3           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-3276        Medium      0.5% (44th)     0.3           
+urllib3        1.23                    2.7.0                                     python        GHSA-qccp-gfcp-xxvc  High        0.4% (35th)     0.3           
+pip            23.0.1                  23.3                                      python        GHSA-mq26-g339-26xf  Medium      0.5% (44th)     0.3           
+pip            23.0.1                  25.3                                      python        GHSA-4xh5-x5gv-qwph  Medium      0.5% (45th)     0.3           
+sqlparse       0.5.5                   0.6.0                                     python        GHSA-pwgv-4x5q-6m9f  High        0.3% (28th)     0.3           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-19672       Medium      0.5% (42nd)     0.3           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-15806       Medium      0.5% (43rd)     0.3           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.12, ...  binary        CVE-2026-0672        Medium      0.5% (43rd)     0.3           
+jinja2         2.10                    3.1.6                                     python        GHSA-cpwx-vrp4-4pq7  Medium      0.5% (44th)     0.3           
+python         3.8.17                  *3.9.21, 3.10.16, 3.11.4, 3.12.0b1        binary        CVE-2024-11168       Low         0.7% (52nd)     0.3           
+wheel          0.40.0                  0.46.2                                    python        GHSA-8rrh-rw8j-w5fx  High        0.4% (30th)     0.3           
+urllib3        1.23                    2.5.0                                     python        GHSA-pq67-6m6q-mj2v  Medium      0.5% (44th)     0.3           
+sqlparse       0.5.5                   0.6.0                                     python        GHSA-prg7-hcfm-mfcr  High        0.3% (29th)     0.3           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-8328        Medium      0.4% (40th)     0.2           
+python         3.8.17                  *3.8.19, 3.9.19, 3.10.14, 3.11.8, ...     binary        CVE-2023-6597        High        0.3% (26th)     0.2           
+python         3.8.17                  *3.9.24, 3.10.19, 3.11.14, 3.12.12, ...   binary        CVE-2025-8291        Medium      0.5% (45th)     0.2           
+python         3.8.17                  *3.13.15, 3.14.7, 3.15.0a6                binary        CVE-2025-15366       Medium      0.4% (39th)     0.2           
+libsystemd0    241-7~deb10u9           241-7~deb10u10                            deb           CVE-2022-3821        Medium      0.4% (40th)     0.2           
+libudev1       241-7~deb10u9           241-7~deb10u10                            deb           CVE-2022-3821        Medium      0.4% (40th)     0.2           
+bash           5.0-4                                                             deb           CVE-2019-18276       Negligible  4.6% (91st)     0.2           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.14, ...  binary        CVE-2026-4786        High        0.3% (26th)     0.2           
+idna           2.7                     3.15                                      python        GHSA-65pc-fj4g-8rjx  Medium      0.4% (37th)     0.2           
+sqlparse       0.5.5                   0.6.0                                     python        GHSA-f2ff-p2ww-7p4p  High        0.3% (19th)     0.2           
+python         3.8.17                  3.15.0a6                                  binary        CVE-2025-15367       Medium      0.4% (33rd)     0.2           
+tar            1.30+dfsg-6                                                       deb           CVE-2005-2541        Negligible  4.0% (90th)     0.2           
+libsqlite3-0   3.27.2-3+deb10u2                                                  deb           CVE-2021-36690       Negligible  3.9% (90th)     0.2           
+python         3.8.17                  *3.12.15, 3.13.18, 3.14.9, 3.15.0rc3      binary        CVE-2026-12345       Medium      0.4% (31st)     0.2           
+python         3.8.17                  *3.8.19, 3.9.19, 3.10.14, 3.11.8, ...     binary        CVE-2024-0450        Medium      0.3% (28th)     0.2           
+requests       2.19.0                  2.32.0                                    python        GHSA-9wx4-h78v-vm56  Medium      0.3% (29th)     0.2           
+django         3.2                     5.2.16                                    python        GHSA-crhf-3pfg-w68w  Medium      0.3% (29th)     0.2           
+pip            23.0.1                  26.1.2                                    python        GHSA-wf93-45jw-7689  Medium      0.3% (26th)     0.2           
+python         3.8.17                  *3.9.23, 3.10.17, 3.11.9, 3.12.3, ...     binary        CVE-2025-1795        Low         0.6% (51st)     0.2           
+libsqlite3-0   3.27.2-3+deb10u2                                                  deb           CVE-2019-19244       Negligible  3.3% (88th)     0.2           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2019-1010022     Negligible  3.2% (88th)     0.2           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2019-1010022     Negligible  3.2% (88th)     0.2           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2019-1010024     Negligible  3.2% (88th)     0.2           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2019-1010024     Negligible  3.2% (88th)     0.2           
+tar            1.30+dfsg-6             1.30+dfsg-6+deb10u1                       deb           CVE-2023-39804       Medium      0.3% (22nd)     0.2           
+tar            1.30+dfsg-6                                                       deb           CVE-2019-9923        Negligible  3.2% (88th)     0.2           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.13, ...  binary        CVE-2026-4519        Low         0.4% (30th)     0.2           
+pip            23.0.1                  26.2.0                                    python        GHSA-qwm4-qh6w-59xr  Medium      0.3% (23rd)     0.2           
+libpcre3       2:8.39-12                                                         deb           CVE-2017-11164       Negligible  3.1% (88th)     0.2           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2019-1010023     Negligible  3.1% (88th)     0.2           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2019-1010023     Negligible  3.1% (88th)     0.2           
+libseccomp2    2.3.3-4                                                           deb           CVE-2019-9893        Negligible  3.1% (88th)     0.2           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-15310       Low         0.6% (50th)     0.2           
+python         3.8.17                  *3.10.22, 3.11.17, 3.12.15, 3.13.16, ...  binary        CVE-2026-82049       High        0.2% (8th)      0.1           
+python         3.8.17                  *3.11.18, 3.12.16, 3.13.18, 3.14.10, ...  binary        CVE-2026-114583      Medium      0.3% (17th)     0.1           
+python         3.8.17                  3.16.0a2                                  binary        CVE-2026-124249      Medium      0.3% (19th)     0.1           
+requests       2.19.0                  2.33.0                                    python        GHSA-gc5v-m9x4-r6x2  Medium      0.3% (25th)     0.1           
+libpcre3       2:8.39-12                                                         deb           CVE-2019-20838       Negligible  2.9% (87th)     0.1           
+python         3.8.17                  3.16.0                                    binary        CVE-2026-116566      Medium      0.3% (18th)     0.1           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2010-4756        Negligible  2.6% (86th)     0.1           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2010-4756        Negligible  2.6% (86th)     0.1           
+libpcre3       2:8.39-12                                                         deb           CVE-2017-7246        Negligible  2.6% (85th)     0.1           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2019-1010025     Negligible  2.5% (85th)     0.1           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2019-1010025     Negligible  2.5% (85th)     0.1           
+python         3.8.17                  *3.9.23, 3.10.18, 3.11.13, 3.12.11, ...   binary        CVE-2025-4516        Medium      0.2% (14th)     0.1           
+libc-bin       2.28-10+deb10u2                                                   deb           CVE-2019-9192        Negligible  2.4% (84th)     0.1           
+libc6          2.28-10+deb10u2                                                   deb           CVE-2019-9192        Negligible  2.4% (84th)     0.1           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-4360        Medium      0.3% (21st)     0.1           
+libpcre3       2:8.39-12                                                         deb           CVE-2017-7245        Negligible  2.4% (84th)     0.1           
+python         3.8.17                  *3.13.14, 3.14.5rc1, 3.15.0b1             binary        CVE-2026-6019        Medium      0.3% (18th)     0.1           
+python         3.8.17                  3.16.0                                    binary        CVE-2026-115559      Medium      0.2% (10th)     0.1           
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.13, ...  binary        CVE-2026-2297        Medium      0.2% (12th)     0.1           
+python         3.8.17                  *3.13.13, 3.14.4, 3.15.0a8                binary        CVE-2026-3446        Medium      0.2% (10th)     0.1           
+django         3.2                     5.2.16                                    python        GHSA-8qcx-xf44-272x  Medium      0.2% (11th)     0.1           
+pip            23.0.1                  26.0                                      python        GHSA-6vgw-5pg2-w6jp  Low         0.4% (39th)     0.1           
+python         3.8.17                  *3.10.20, 3.11.15, 3.12.13, 3.13.10, ...  binary        CVE-2025-13837       Medium      0.2% (15th)     0.1           
+django         3.2                     5.2.15                                    python        GHSA-923m-gv2p-w5qp  Low         0.4% (32nd)     0.1           
+django         3.2                     5.2.16                                    python        GHSA-3h9f-r86x-qvjx  Low         0.4% (31st)     0.1           
+libexpat1      2.2.6-2+deb10u6                                                   deb           CVE-2024-28757       Negligible  2.0% (81st)     0.1           
+python         3.8.17                  3.16.0                                    binary        CVE-2026-16052       Low         0.4% (33rd)     < 0.1         
+libtasn1-6     4.13-3+deb10u1                                                    deb           CVE-2018-1000654     Negligible  2.0% (81st)     < 0.1         
+python         3.8.17                  3.16.0                                    binary        CVE-2026-103995      Low         0.4% (35th)     < 0.1         
+sqlparse       0.5.5                   0.6.0                                     python        GHSA-cfqr-cjx5-5jcm  Medium      0.2% (8th)      < 0.1         
+libgcrypt20    1.8.4-5+deb10u1                                                   deb           CVE-2018-6829        Negligible  1.8% (79th)     < 0.1         
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-6879        Low         0.4% (31st)     < 0.1         
+perl-base      5.28.1-6+deb10u1                                                  deb           CVE-2023-31486       Negligible  1.7% (78th)     < 0.1         
+python         3.8.17                  3.16.0                                    binary        CVE-2026-115791      Medium      0.2% (5th)      < 0.1         
+libsqlite3-0   3.27.2-3+deb10u2                                                  deb           CVE-2021-45346       Negligible  1.6% (76th)     < 0.1         
+django         3.2                     5.2.15                                    python        GHSA-8cjm-8mp7-r2xf  Low         0.3% (21st)     < 0.1         
+tar            1.30+dfsg-6                                                       deb           CVE-2022-48303       Negligible  1.5% (75th)     < 0.1         
+python         3.8.17                  *3.11.16, 3.12.14, 3.13.15, 3.14.7, ...   binary        CVE-2026-12003       Medium      0.1% (3rd)      < 0.1         
+sqlparse       0.5.5                   0.6.0                                     python        GHSA-3496-9g83-7v6x  Medium      0.1% (2nd)      < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2020-13529       Negligible  1.4% (74th)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2020-13529       Negligible  1.4% (74th)     < 0.1         
+django         3.2                     5.2.15                                    python        GHSA-h7pc-vwp9-298g  Low         0.2% (16th)     < 0.1         
+pip            23.0.1                  26.1                                      python        GHSA-jp4c-xjxw-mgf9  Medium      0.1% (2nd)      < 0.1         
+pip            23.0.1                  26.1                                      python        GHSA-58qw-9mgm-455v  Medium      0.1% (3rd)      < 0.1         
+python         3.8.17                  *3.9.25, 3.10.20, 3.11.15, 3.12.13, ...   binary        CVE-2025-6075        Medium      0.1% (4th)      < 0.1         
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-0864        Medium      0.1% (2nd)      < 0.1         
+apt            1.8.2.3                                                           deb           CVE-2011-3374        Negligible  1.2% (69th)     < 0.1         
+libapt-pkg5.0  1.8.2.3                                                           deb           CVE-2011-3374        Negligible  1.2% (69th)     < 0.1         
+tar            1.30+dfsg-6                                                       deb           CVE-2021-20193       Negligible  1.1% (66th)     < 0.1         
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.13, ...  binary        CVE-2025-13462       Low         0.2% (7th)      < 0.1         
+login          1:4.5-1.1                                                         deb           CVE-2007-5686        Negligible  0.9% (62nd)     < 0.1         
+passwd         1:4.5-1.1                                                         deb           CVE-2007-5686        Negligible  0.9% (62nd)     < 0.1         
+python         3.8.17                  *3.10.21, 3.11.16, 3.12.14, 3.13.15, ...  binary        CVE-2026-18503       Low         0.1% (2nd)      < 0.1         
+libpcre3       2:8.39-12                                                         deb           CVE-2017-16231       Negligible  0.5% (47th)     < 0.1         
+perl-base      5.28.1-6+deb10u1                                                  deb           CVE-2011-4116        Negligible  0.5% (46th)     < 0.1         
+login          1:4.5-1.1                                                         deb           CVE-2019-19882       Negligible  0.5% (45th)     < 0.1         
+passwd         1:4.5-1.1                                                         deb           CVE-2019-19882       Negligible  0.5% (45th)     < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2013-4392        Negligible  0.5% (42nd)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2013-4392        Negligible  0.5% (42nd)     < 0.1         
+bsdutils       1:2.33.1-0.1                                                      deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+fdisk          2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libblkid1      2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libfdisk1      2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libmount1      2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libsmartcols1  2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libuuid1       2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+mount          2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+util-linux     2.33.1-0.1                                                        deb           CVE-2022-0563        Negligible  0.4% (39th)     < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2019-20386       Negligible  0.4% (38th)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2019-20386       Negligible  0.4% (38th)     < 0.1         
+libexpat1      2.2.6-2+deb10u6                                                   deb           CVE-2023-52426       Negligible  0.4% (35th)     < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2023-31439       Negligible  0.3% (30th)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2023-31439       Negligible  0.3% (30th)     < 0.1         
+coreutils      8.30-3                                                            deb           CVE-2017-18018       Negligible  0.3% (30th)     < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2023-31437       Negligible  0.3% (29th)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2023-31437       Negligible  0.3% (29th)     < 0.1         
+libsystemd0    241-7~deb10u9                                                     deb           CVE-2023-31438       Negligible  0.3% (27th)     < 0.1         
+libudev1       241-7~deb10u9                                                     deb           CVE-2023-31438       Negligible  0.3% (27th)     < 0.1         
+login          1:4.5-1.1                                                         deb           CVE-2013-4235        Negligible  0.3% (25th)     < 0.1         
+passwd         1:4.5-1.1                                                         deb           CVE-2013-4235        Negligible  0.3% (25th)     < 0.1         
+gpgv           2.2.12-1+deb10u2                                                  deb           CVE-2022-3219        Negligible  0.3% (25th)     < 0.1         
+python         3.8.17                  3.16.0a2                                  binary        CVE-2026-19552       Negligible  0.3% (23rd)     < 0.1         
+python         3.8.17                  *3.13.13, 3.14.4, 3.15.0a8                binary        CVE-2026-3479        Negligible  0.3% (20th)     < 0.1         
+setuptools     57.5.0                  84.1.0                                    python        GHSA-xmj3-9gf7-h52w  Low         N/A             N/A

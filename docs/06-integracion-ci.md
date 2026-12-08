@@ -19,7 +19,7 @@ flowchart LR
         ST --> R[rescan-sboms.sh<br/>DB del día]
         R --> AL[Alerta si hay P1 nuevos]
     end
-    ST --> DT[Dependency-Track<br/>(opcional)]
+    ST --> DT["Dependency-Track<br/>(opcional)"]
 ```
 
 ## 2. Decisiones de diseño (y por qué)
